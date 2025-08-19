@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <title>Document</title>
+    <style>
+        .parent{
+           margin-top: 250px;
+           margin-left: 250px;
+            height:80px;
+            width:870px;
+            border:2px solid;
+            display: flex;
+            background-color: black;
+            border-radius: 5px;
+        }
+        .child1{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+            
+        }
+        #icon{
+            font-size: 35px;
+            color:azure;
+        }
+        #arrow{
+            font-size: 20px;
+            color:azure;
+        }
+        .child2{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child3{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child4{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child5{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .sub{
+            height:50% ;
+            width:40px ;
+            background-color: green;
+            border-radius: 3px;
+        }
+        #up-arrow{
+            font-size: 30px;
+        }
+        .child6{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child7{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child8{
+            /* border: 2px solid red; */
+            width:100px;
+            height: 100%;
+        }
+        .child9{
+            /* border: 2px solid red; */
+            width:80px;
+            height: 100%;
+        }
+        p{
+            color: beige;
+        }
+        .box{
+            /* border: 2px solid; */
+            height: 40px;
+            width: 400px;
+            margin-left: 550px;
+            display: flex;
+            border-radius: 0px 0px 10px 10px;
+        }
+        .box1{
+            width: 70%;
+            background-color: green;
+            display: inline-block;
+            border-radius: 0px 0px 0px 10px;
+           
+        }
+        .box2{
+            width: 30%;
+            background-color: red;
+            border-radius: 0px 0px 10px 0px;
+        }
+        #para{
+           
+            color: black;
+            padding-left: 30px;
+        }
+    </style>
+</head>
+<body>
+   <div class="parent">
+        <div class="child1" >
+            <i class="bi bi-mic"id="icon"></i>
+            <i class="bi bi-chevron-down" id="arrow"></i>
+            <p>Audio</p>
+        </div>
+        <div class="child2">
+            <i class="bi bi-camera-video-off" id="icon"></i>
+            <i class="bi bi-chevron-down" id="arrow"></i>
+            <p>Video</p>
+        </div>
+        <div class="child3" >
+            <i class="bi bi-people-fill" id="icon"></i>
+            <i class="bi bi-chevron-down" id="arrow"></i>
+            <p>Participants</p>
+        </div>
+        <div class="child4">
+            <i class="bi bi-chat-dots" id="icon"></i>
+            <i class="bi bi-chevron-down" id="arrow"></i>
+            <p>Chat</p>
+        </div>
+        <div class="child5">
+            <div class="sub">
+                <i class="bi bi-arrow-up" id="up-arrow"></i>
+            </div>
+            <p>Share</p>
+        </div>
+        <div class="child6">
+            <i class="bi bi-pause-fill" id="icon"></i>
+            <p>Pause</p>
+        </div>
+        <div class="child7">
+            <i class="bi bi-pen" id="icon"></i>
+            <p>Annotate</p>
+        </div>
+        <div class="child8">
+            <i class="bi bi-person-square" id="icon"></i>
+            <p>Hide meeting</p>
+        </div>
+        <div class="child9">
+            <i class="bi bi-three-dots" id="icon"></i>
+            <p>More</p>
+
+        </div>
+    </div>
+    <div class="box">
+        <div class="box1">
+            <!-- <i class="bi bi-arrow-90deg-up"></i> -->
+            <p id="para">You are screen sharing</p>
+        </div>
+        
+        <div class="box2">
+            <p id="para">Stop</p>
+        </div>
+    </div>
+</body>
+</html>
